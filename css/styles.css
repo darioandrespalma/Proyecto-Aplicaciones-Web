@@ -1,0 +1,202 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+/*configuracion de la barra de navegacion*/
+header {
+    background-image: url('../img/header-index.jpg');
+    background-size: cover;
+    color: white;
+    padding: 5px;
+    text-align: center;
+    height: 160px;
+    border: 1px solid #333;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/*configuracion del cuepo de la pag*/
+main {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    padding: 10px;
+    width: 450px;
+}
+
+section h2 {
+    color: #333;
+    font-size: 20px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+}
+
+section img {
+    max-width: 95%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+section p {
+    color: #333;
+    font-size: 14px;
+    text-align: justify;
+    margin: 0 10px 10px 10px;
+}
+
+.boton-enfermedad{
+    cursor: pointer;   
+    border-radius: 10px;
+    width: 100px;
+    height: 40px;
+    background-color: #6f0404;
+    color: white;
+}
+
+button {
+    background-color: #379337;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 7px;
+    border: 1px solid #9f1212;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1px 0;
+    position: absolute;
+    width: 100%;
+}
+
+#upload {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 40%;
+    margin-top: 20px;
+}
+
+#upload form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#upload label {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#upload input[type="file"] {
+    margin-bottom: 10px;
+}
+
+#image-preview {
+    margin-top: 10px;
+}
+
+#image-preview img {
+    max-width: 100%;
+    border-radius: 10px;
+    display: none;
+}
+
+#about {
+    gap: 10px;
+    width: 600px;
+    height: 350px;
+    padding: 20px;
+    margin: 15px 0px 15px 0px;
+}
+
+#about h2 {
+    font-size: 24px;
+}
+
+#about p {
+    font-size: 14px;
+    text-align: justify;
+    width: 500px;
+    margin: 0px 0px 10px 50px;
+}
+
+/*desde aquí empieza el diseño de la página de contacto*/
+#contact {
+    gap: 10px;
+    width: 600px;
+    height: 360px;
+    padding: 20px;
+    margin: 15px 0px 15px 0px;
+}
+
+#contact h2 {
+    font-size: 30px;
+}
+
+.centrar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#contact p {
+    font-size: 14px;
+    text-align: justify;
+    width: 300px;
+    margin: 0px 0px 10px 50px;
+}
+
+#contact img {
+    width: 200px;
+}
+
+/* Desde aui empieza el diseño de la página de guía */
+#guide {
+    width: 600px;
+    height: 350px;
+    padding: 35px;
+}
+
+#guide h2 {
+    font-size: 30px;
+}
+
+#guide p {
+    font-size: 16px;
+    text-align: justify;
+    margin: 10px 0px 10px 10px;
+}

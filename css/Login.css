@@ -1,0 +1,136 @@
+/* Estilo general */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('../img/FondoLogin.png'); /* Fondo de la imagen */
+    color:#000000;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: rgb(133, 50, 50);
+}
+
+/* Encabezado */
+header {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+header img {
+    height: 150px;
+    margin: 0px 40px 0px 40px;
+}
+
+.header-text{
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    margin: 0px 20px 0px 20px;
+}
+
+.btn-div{
+    margin: 0px 0px 90px 0px;    
+}
+
+.button-return{
+    cursor: pointer;
+    border-radius: 80px;
+    justify-content:center;
+    color: rgba(0, 0, 0, 0.0);
+    width: 50px;
+    height: 50px;
+    margin: 0px 200px 0px 0px;
+    background-image: url('../img/botonRegreso.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 1px solid #911c1c;
+}
+
+/* Contenedor del formulario */
+.Caja {
+    background-color: rgba(50, 50, 50, 0.8);
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+form h1 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+label {
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #5a5a5a;
+    font-size: 1rem;
+    background-color: #ffffff; /* Fondo claro para accesibilidad */
+}
+
+input:focus {
+    border: 1px solid #5cb85c;
+    outline: none;
+}
+
+/* Botón de envío */
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #388e3c; /* Verde más oscuro */
+    color: #ffffff; /* Texto blanco para contraste */
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2e7d32; /* Color hover */
+}
+
+/* Mensaje de error */
+.bad {
+    color: #ff5252; /* Rojo más visible */
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Responsividad */
+@media (max-width: 600px) {
+    .Caja {
+        width: 90%;
+        padding: 20px;
+    }
+
+    header img {
+        height: 60px; /* Tamaño reducido en dispositivos pequeños */
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+}

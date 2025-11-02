@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Plant Image</title>
+    <link rel="stylesheet" href="css/Stylebanana.css">
+</head>
+
+<body>
+    <div class="container">
+        <form id="upload-form" action="cargarimg/uploadBanana.php" method="POST" enctype="multipart/form-data">
+            <h1>Subir imagen de planta del banano</h1>
+            <label for="file">Elige una imagen:</label>
+            <input type="file" id="file" name="file" accept="image/*" required onchange="previewImage(event)">
+            <button type="submit">Subir imagen</button>
+            <div id="image-preview">
+                <img id="preview" src="" alt="Image Preview" style="display: none;">
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <button class="back-button" onclick="window.location.href='index.php'"><strong>REGRESAR</strong></button>
+    </footer>
+
+    <script>
+        function previewImage(event) {
+            var reader = new FileReader();
+            reader.onload = function () {
+                var preview = document.getElementById('preview');
+                preview.src = reader.result;
+                preview.style.display = 'block';
+            }
+            reader.readAsDataURL(event.target.files[0]);
+        }
+    </script>
+</body>
+
+</html>
